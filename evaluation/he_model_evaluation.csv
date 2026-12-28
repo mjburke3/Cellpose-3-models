@@ -1,0 +1,13 @@
+group,image,diameter,nuclei_after_correction,added_missed_by_model_FN,removed_false_by_model_FP,nuclei_drawn_by_model,kept_TP,precision,recall,F1
+Canine H&E 20X (held out),20X_temporalis,12.28,509,5,0,504,504,1.0,0.9901768172888016,0.9950641658440276
+Canine H&E 20X (held out),20X_extensor_carpi_ulnaris,12.28,537,11,0,526,526,1.0,0.9795158286778398,0.9896519285042332
+Canine H&E 20X (held out),20X_deltoideus,12.28,279,2,1,278,277,0.9964028776978416,0.992831541218638,0.9946140035906642
+Canine H&E 20X (held out),20X_rectus_abdominis,12.28,267,2,1,266,265,0.9962406015037594,0.99250936329588,0.9943714821763602
+Canine H&E 20X (held out),20X_gracilis,12.28,256,0,0,256,256,1.0,1.0,1.0
+Mouse/xenograft hematoxylin 40X (manuscript),40X_hematoxylin_01_POLR2A,36.8,94,0,0,94,94,1.0,1.0,1.0
+Mouse/xenograft hematoxylin 40X (manuscript),40X_hematoxylin_02_DAPB,36.8,115,4,2,113,111,0.9823008849557522,0.9652173913043478,0.9736842105263158
+Mouse/xenograft hematoxylin 40X (manuscript),40X_hematoxylin_03_POLR2A,36.8,147,9,0,138,138,1.0,0.9387755102040816,0.968421052631579
+Mouse/xenograft hematoxylin 40X (manuscript),40X_hematoxylin_04_DAPB,36.8,155,6,0,149,149,1.0,0.9612903225806452,0.9802631578947368
+Mouse/xenograft hematoxylin 40X (manuscript),40X_hematoxylin_05_DAPB,36.8,166,5,0,161,161,1.0,0.9698795180722892,0.984709480122324
+Mouse/xenograft hematoxylin 40X (manuscript),40X_hematoxylin_06,36.8,253,16,2,239,237,0.99163179916318,0.9367588932806324,0.9634146341463414
+Mouse/xenograft hematoxylin 40X (manuscript),40X_hematoxylin_07,36.8,176,10,0,166,166,1.0,0.9431818181818182,0.9707602339181286

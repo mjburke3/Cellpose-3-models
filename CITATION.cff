@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below, and cite the associated manuscript (Burke MJ, Yue Y, Han J, et al., manuscript under review)."
+title: "Cellpose-3-models: custom Cellpose nuclei segmentation models"
+abstract: "Three custom Cellpose models for nuclei segmentation in 10X DAPI muscle, 20X H&E muscle and 40X unmixed-hematoxylin liver images, with model cards."
+type: software
+license: MIT
+authors:
+  - family-names: Burke
+    given-names: Matthew J.
+    orcid: "https://orcid.org/0000-0002-9112-5452"
+    affiliation: "Department of Molecular Microbiology and Immunology, School of Medicine, University of Missouri, Columbia, MO"
+repository-code: "https://github.com/mjburke3/Cellpose-3-models"
+keywords:
+  - "cellpose"
+  - "nuclei segmentation"
+  - "deep learning"
+  - "histology"
+  - "microscopy"
