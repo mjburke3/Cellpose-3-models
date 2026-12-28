@@ -22,7 +22,7 @@ A custom [Cellpose](https://github.com/MouseLand/cellpose) model for segmenting 
 - **Developed and trained by:** Matthew J. Burke ([ORCID](https://orcid.org/0000-0002-9112-5452)), Department of Molecular Microbiology and Immunology, School of Medicine, University of Missouri, Columbia, MO
 - **Paper:** Burke MJ, Yue Y, Han J, et al., manuscript under review
 - **Code and pipelines:** https://github.com/mjburke3/Cellpose-3-models and https://github.com/mjburke3/CellProfiler_BaseScopeRED
-- **Archived release:** https://doi.org/(PENDING)
+- **Archived release:** https://doi.org/10.5281/zenodo.25732059 (v1.0)
 
 ## Model details
 
@@ -47,7 +47,7 @@ Instance segmentation of nuclei in H&E-stained skeletal muscle sections at 20X b
 
 ## Training data
 
-20X brightfield images of H&E-stained canine skeletal muscle sections, taken on the same Nikon E800 setup (0.351 µm/px). The canine samples are sensitive and the images are reserved for a separate study, so this training set is not deposited.
+20X brightfield images of H&E-stained canine skeletal muscle sections, taken on the same Nikon E800 setup (0.351 µm/px). The canine images are confidential data reserved for a separate study, so this training set is not deposited.
 
 ## Training procedure
 
@@ -104,7 +104,7 @@ Its objects were kept only if their mean intensity in the unmixed hematoxylin ch
 
 ## Limitations
 
-- The training images are not deposited (sensitive canine samples, reserved for a separate study); the evaluation above is the public measure of its performance.
+- The training images are not deposited (confidential data reserved for a separate study); the evaluation above is the public measure of its performance.
 - The model was trained on canine muscle; in the manuscript it was applied to mouse muscle, to hematoxylin-only BaseScope sections at 40X, not to the 20X H&E images it was trained on.
 - The model is specific to the training imaging setup. Check segmentation visually, or retrain from this model, before use on new data.
 

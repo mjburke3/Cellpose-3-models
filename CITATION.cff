@@ -4,6 +4,8 @@ title: "Cellpose-3-models: custom Cellpose nuclei segmentation models"
 abstract: "Three custom Cellpose models for nuclei segmentation in 10X DAPI muscle, 20X H&E muscle and 40X unmixed-hematoxylin liver images, with model cards."
 type: software
 license: MIT
+doi: "10.5281/zenodo.25732059"
+version: "1.0"
 authors:
   - family-names: Burke
     given-names: Matthew J.

@@ -22,7 +22,7 @@ A custom [Cellpose](https://github.com/MouseLand/cellpose) model for segmenting 
 - **Developed and trained by:** Matthew J. Burke ([ORCID](https://orcid.org/0000-0002-9112-5452)), Department of Molecular Microbiology and Immunology, School of Medicine, University of Missouri, Columbia, MO
 - **Paper:** Burke MJ, Yue Y, Han J, et al., manuscript under review
 - **Code and pipelines:** https://github.com/mjburke3/Cellpose-3-models and https://github.com/mjburke3/CellProfiler_BaseScopeRED
-- **Archived release:** https://doi.org/(PENDING)
+- **Archived release:** https://doi.org/10.5281/zenodo.25732059 (v1.0)
 
 ## Model details
 

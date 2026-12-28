@@ -3,7 +3,7 @@
 Custom [Cellpose 3](https://www.cellpose.org/) machine-learning models for segmentation of nuclei in brightfield and fluorescent histological images of skeletal muscle and liver tissue.
 
 > **Citation:** Burke MJ, Yue Y, Han J, et al. Manuscript under review.
-> **Archived release (DOI):** https://doi.org/(PENDING)
+> **Archived release (DOI):** https://doi.org/10.5281/zenodo.25732059 (v1.0)
 >
 > **Model cards:** each model has a Hugging Face-style model card in `model_cards/<model name>/README.md` (training data, procedure, evaluation, settings used in the manuscript and limitations).
 
@@ -163,13 +163,13 @@ Training images and their corrected masks (Cellpose `_seg.npy` files) are availa
 
 ## Validation
 
-During human-in-the-loop training, each new image was first segmented by the model current at that round, which had not been trained on it. The hand corrections logged in each `_seg.npy` file therefore measure that model's detection errors. The last image of each training set was corrected after the final model was saved and was never used for training. The H&E model's training set is not public (confidential canine data, reserved for a separate study), so it was scored separately, in the same way, on held-out canine H&E images and on images from the manuscript dataset. Those evaluation images and masks are available at https://doi.org/10.5281/zenodo.25730676.
+During human-in-the-loop training, each new image was first segmented by the model current at that round, which had not been trained on it. The hand corrections logged in each `_seg.npy` file therefore measure that model's detection errors. The last image of each training set was corrected after the final model was saved and was never used for training. The H&E model's training set is not public (confidential data reserved for a separate study), so it was scored separately, in the same way, on held-out canine H&E images and on images from the manuscript dataset. Those evaluation images and masks are available at https://doi.org/10.5281/zenodo.25730676.
 
 | Model | Final model on held-out image | Earlier rounds (median F1, range) |
 |---|---|---|
 | 10X DAPI muscle (V10) | F1 0.999 (4 of 1,999 nuclei added, none removed) | 0.979 (0.954–0.992), 10 images |
 | 40X liver (v20) | F1 0.999 (1 of 342 nuclei added, none removed) | 0.983 (0.863–0.994), 20 images |
-| 20X H&E muscle (V27) | Held-out canine H&E (5 images): F1 0.994 (20 of 1,848 nuclei added, 2 removed). Manuscript mouse/xenograft hematoxylin 40X (7 images): F1 0.975 (50 of 1,106 added, 4 removed) | training set not public (sensitive canine samples, reserved for a separate study); scored separately |
+| 20X H&E muscle (V27) | Held-out canine H&E (5 images): F1 0.994 (20 of 1,848 nuclei added, 2 removed). Manuscript mouse/xenograft hematoxylin 40X (7 images): F1 0.975 (50 of 1,106 added, 4 removed) | training set not public (confidential data reserved for a separate study); scored separately |
 
 Recall = (final − added) / final; precision = (final − added) / (final − added + removed). Reshaped outlines are not counted, so these figures measure detection, not boundary accuracy. Details are in each model card.
 
