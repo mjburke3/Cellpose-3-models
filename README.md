@@ -163,7 +163,7 @@ Training images and their corrected masks (Cellpose `_seg.npy` files) are availa
 
 ## Validation
 
-During human-in-the-loop training, each new image was first segmented by the model current at that round, which had not been trained on it. The hand corrections logged in each `_seg.npy` file therefore measure that model's detection errors. The last image of each training set was corrected after the final model was saved and was never used for training. The H&E model's training set is not public (sensitive canine samples, reserved for a separate study), so it was scored separately, in the same way, on held-out canine H&E images and on images from the manuscript dataset. Those evaluation images and masks are available at https://doi.org/10.5281/zenodo.25730676.
+During human-in-the-loop training, each new image was first segmented by the model current at that round, which had not been trained on it. The hand corrections logged in each `_seg.npy` file therefore measure that model's detection errors. The last image of each training set was corrected after the final model was saved and was never used for training. The H&E model's training set is not public (confidential canine data, reserved for a separate study), so it was scored separately, in the same way, on held-out canine H&E images and on images from the manuscript dataset. Those evaluation images and masks are available at https://doi.org/10.5281/zenodo.25730676.
 
 | Model | Final model on held-out image | Earlier rounds (median F1, range) |
 |---|---|---|
